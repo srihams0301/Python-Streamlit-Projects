@@ -19,4 +19,4 @@ if file:
         st.write("Each person pays:", round(total / people, 2))
     else:
         st.warning("No amount found on the receipt.")
-        
+pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
